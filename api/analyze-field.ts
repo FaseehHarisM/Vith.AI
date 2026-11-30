@@ -22,7 +22,7 @@ const corsHeaders = {
 };
 
 const MAX_STR = 200;
-const LANGUAGE_NAMES: Record<string, string> = { en: "English", hi: "Hindi (हिन्दी)", kn: "Kannada (ಕನ್ನಡ)", te: "Telugu (తెలుగు)", ta: "Tamil (தமிழ்)" };
+const LANGUAGE_NAMES: Record<string, string> = { en: "English", ml: "Malayalam (മലയാളം)", hi: "Hindi (हिन्दी)", kn: "Kannada (ಕನ್ನಡ)", te: "Telugu (తెలుగు)", ta: "Tamil (தமிழ்)" };
 function sanitizeLanguage(v: unknown): string {
   const value = clampStr(v).toLowerCase();
   if (LANGUAGE_NAMES[value]) return LANGUAGE_NAMES[value];
@@ -264,7 +264,7 @@ serve(async (req) => {
     }
 
     // ── Mode 2: AI-powered analysis ─────────────────────────────
-    let { fieldName, crop, area, location, temperature, humidity, windSpeed, soilMoisture, ndviEstimate, isUrban, soilData, aqiData } = body;
+    let { fieldName, crop, area, location, temperature, humidity, windSpeed, soilMoisture, ndviEstimate, isUrban, soilData, aqiData, responseLanguage } = body;
     fieldName = clampStr(fieldName);
     crop = clampStr(crop);
     location = clampStr(location);

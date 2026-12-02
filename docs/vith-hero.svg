@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="VITH.AI — Satellite-Powered Agricultural Decision Support">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050f08"/>
+      <stop offset="55%" stop-color="#091a0e"/>
+      <stop offset="100%" stop-color="#0e2915"/>
+    </linearGradient>
+    <radialGradient id="topGlow" cx="50%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#7BC75B" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#7BC75B" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#7BC75B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ndviGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d73027"/>
+      <stop offset="35%" stop-color="#fdae61"/>
+      <stop offset="65%" stop-color="#a6d96a"/>
+      <stop offset="100%" stop-color="#1a9850"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#7BC75B" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="1196" height="316" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base gradient + grid + radial glow -->
+    <rect width="1200" height="320" fill="url(#bgGrad)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <rect width="1200" height="320" fill="url(#topGlow)"/>
+
+    <!-- Subtle orbital satellite rings on right -->
+    <circle cx="965" cy="160" r="190" fill="none" stroke="#7BC75B" stroke-opacity="0.08" stroke-width="1" stroke-dasharray="6 8"/>
+    <circle cx="965" cy="160" r="135" fill="none" stroke="#7BC75B" stroke-opacity="0.12" stroke-width="1"/>
+    <circle cx="835" cy="115" r="4" fill="#7BC75B" fill-opacity="0.85"/>
+    <circle cx="1095" cy="215" r="3" fill="#b3e099" fill-opacity="0.7"/>
+
+    <!-- Left Brand Emblem -->
+    <rect x="64" y="56" width="84" height="84" rx="20" fill="#0d2411" stroke="#316335" stroke-width="2.5"/>
+    <g transform="translate(80, 72) scale(2.16)" fill="none" stroke="#7BC75B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 20h10"/>
+      <path d="M10 20c5.5-2.5.8-6.4 3-10"/>
+      <path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/>
+      <path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/>
+    </g>
+
+    <!-- Status Pill -->
+    <rect x="168" y="56" width="404" height="28" rx="14" fill="#7BC75B" fill-opacity="0.12" stroke="#7BC75B" stroke-opacity="0.35" stroke-width="1"/>
+    <circle cx="186" cy="70" r="4" fill="#7BC75B"/>
+    <text x="199" y="74" fill="#a8e28c" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.4">SATELLITE-POWERED AGRICULTURAL INTELLIGENCE</text>
+
+    <!-- Main Wordmark -->
+    <text x="168" y="136" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1">
+      <tspan fill="#ffffff">VITH</tspan><tspan fill="#7BC75B">.AI</tspan>
+    </text>
+
+    <!-- Tagline -->
+    <text x="64" y="188" fill="#d4e7d8" fill-opacity="0.88" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="500">
+      Every seed deserves intelligence — from space imagery to daily farm action.
+    </text>
+    <text x="64" y="216" fill="#9bc2a5" fill-opacity="0.72" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400">
+      Sentinel-2 NDVI  ·  ISRIC SoilGrids  ·  Open-Meteo Climate  ·  Groq AI Crop Planner  ·  Malayalam Voice
+    </text>
+
+    <!-- Live Deployment Pill -->
+    <rect x="64" y="242" width="296" height="36" rx="10" fill="#13331b" stroke="#7BC75B" stroke-opacity="0.45" stroke-width="1.2"/>
+    <circle cx="84" cy="260" r="4.5" fill="#7BC75B"/>
+    <text x="98" y="265" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">LIVE  ·  vith-ai-live.vercel.app</text>
+
+    <!-- Right Telemetry Card -->
+    <rect x="780" y="54" width="356" height="212" rx="16" fill="#08170c" fill-opacity="0.92" stroke="#24532b" stroke-width="1.2"/>
+    <text x="804" y="84" fill="#7BC75B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">LIVE FARM TELEMETRY ENGINE</text>
+    <line x1="804" y1="98" x2="1112" y2="98" stroke="#1b4022" stroke-width="1"/>
+
+    <!-- Metric tiles inside telemetry card -->
+    <rect x="804" y="114" width="144" height="62" rx="10" fill="#0d2412" stroke="#1f4926" stroke-width="1"/>
+    <text x="818" y="135" fill="#89b091" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="600">HEALTH INDEX</text>
+    <text x="818" y="162" fill="#7BC75B" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="22" font-weight="800">0 – 100</text>
+
+    <rect x="964" y="114" width="148" height="62" rx="10" fill="#0d2412" stroke="#1f4926" stroke-width="1"/>
+    <text x="978" y="135" fill="#89b091" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="600">EDGE RUNTIME</text>
+    <text x="978" y="162" fill="#ffffff" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="22" font-weight="800">14 APIs</text>
+
+    <!-- NDVI Spectrum Bar -->
+    <text x="804" y="204" fill="#9bc2a5" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5" font-weight="600">SENTINEL-2 VEGETATION (NDVI)</text>
+    <text x="1062" y="204" fill="#7BC75B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">10m RES</text>
+    <rect x="804" y="216" width="308" height="12" rx="6" fill="url(#ndviGrad)"/>
+    <text x="804" y="246" fill="#7c9d83" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10.5">Stressed</text>
+    <text x="935" y="246" fill="#7c9d83" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10.5">Moderate</text>
+    <text x="1073" y="246" fill="#7c9d83" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10.5">Healthy</text>
+  </g>
+
+  <!-- Outer border -->
+  <rect x="2" y="2" width="1196" height="316" rx="22" fill="none" stroke="#7BC75B" stroke-opacity="0.28" stroke-width="1.5"/>
+</svg>
